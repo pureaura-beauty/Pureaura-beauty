@@ -352,4 +352,30 @@ nav a:hover {
     line-height: 1.7;
     max-width: 450px;
     margin: 12px auto 20px;
+    /* DELIVERY & PAYMENT SECTION */
+
+.delivery-section {
+    background-color: #fff0f3;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.delivery-info {
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 12px;
+    border: 1px solid #f3d5df;
+}
+
+.delivery-info h3 {
+    color: #a64d79;
+    margin-bottom: 10px;
+}
+
+.delivery-info p {
+    line-height: 1.7;
+    color: #38272d;
+}
 }
