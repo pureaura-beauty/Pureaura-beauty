@@ -132,7 +132,7 @@ function checkoutWhatsApp() {
     }
 
     // Enter your WhatsApp business number
-    const phoneNumber = "254710156610";
+    const phoneNumber = "254714417743";
 
     if (phoneNumber.includes("X")) {
         alert("Please configure your WhatsApp number first.");
